@@ -1,0 +1,536 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{EE32D08B-B04F-4642-AD41-736F0B96650C}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>college_project.My.MyApplication</StartupObject>
+    <RootNamespace>college_project</RootNamespace>
+    <AssemblyName>college project</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>college project.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>college project.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="FlashControlV71, Version=1.0.3187.32366, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="MetroFramework, Version=1.4.0.0, Culture=neutral, PublicKeyToken=5f91a84759bf584a, processorArchitecture=MSIL">
+      <HintPath>..\packages\MetroModernUI.1.4.0.0\lib\net\MetroFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="MetroFramework.Design, Version=1.4.0.0, Culture=neutral, PublicKeyToken=5f91a84759bf584a, processorArchitecture=MSIL">
+      <HintPath>..\packages\MetroModernUI.1.4.0.0\lib\net\MetroFramework.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="MetroFramework.Fonts, Version=1.4.0.0, Culture=neutral, PublicKeyToken=5f91a84759bf584a, processorArchitecture=MSIL">
+      <HintPath>..\packages\MetroModernUI.1.4.0.0\lib\net\MetroFramework.Fonts.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Threading.Tasks" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="absence.Designer.vb">
+      <DependentUpon>absence.vb</DependentUpon>
+    </Compile>
+    <Compile Include="absence.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="absence_form_report.Designer.vb">
+      <DependentUpon>absence_form_report.vb</DependentUpon>
+    </Compile>
+    <Compile Include="absence_form_report.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="courses.Designer.vb">
+      <DependentUpon>courses.vb</DependentUpon>
+    </Compile>
+    <Compile Include="courses.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="courses_form_report.Designer.vb">
+      <DependentUpon>courses_form_report.vb</DependentUpon>
+    </Compile>
+    <Compile Include="courses_form_report.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="evaluation_form_report.Designer.vb">
+      <DependentUpon>evaluation_form_report.vb</DependentUpon>
+    </Compile>
+    <Compile Include="evaluation_form_report.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="holidays_form_report.Designer.vb">
+      <DependentUpon>holidays_form_report.vb</DependentUpon>
+    </Compile>
+    <Compile Include="holidays_form_report.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="courses_report.vb">
+      <DependentUpon>courses_report.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="letter_of_thanks_form_report.Designer.vb">
+      <DependentUpon>letter_of_thanks_form_report.vb</DependentUpon>
+    </Compile>
+    <Compile Include="letter_of_thanks_form_report.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="login.Designer.vb">
+      <DependentUpon>login.vb</DependentUpon>
+    </Compile>
+    <Compile Include="login.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="penalties_form_report.Designer.vb">
+      <DependentUpon>penalties_form_report.vb</DependentUpon>
+    </Compile>
+    <Compile Include="penalties_form_report.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="penalties_report.vb">
+      <DependentUpon>penalties_report.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="absence_report.vb">
+      <DependentUpon>absence_report.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="promotion_and_bonus_form_report.Designer.vb">
+      <DependentUpon>promotion_and_bonus_form_report.vb</DependentUpon>
+    </Compile>
+    <Compile Include="promotion_and_bonus_form_report.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="years_of_service_form_report.Designer.vb">
+      <DependentUpon>years_of_service_form_report.vb</DependentUpon>
+    </Compile>
+    <Compile Include="years_of_service_form_report.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="years_of_service_report.vb">
+      <DependentUpon>years_of_service_report.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="evaluation_report.vb">
+      <DependentUpon>evaluation_report.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="promotion_and_bonus_report.vb">
+      <DependentUpon>promotion_and_bonus_report.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="letter_of_thanks_report.vb">
+      <DependentUpon>letter_of_thanks_report.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="holidays_report.vb">
+      <DependentUpon>holidays_report.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="employee_information_report.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>employee_information_report.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="CustomComboBox.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="CustomTextBox.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="test2DataSet.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>test2DataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="employee_information_form_report.Designer.vb">
+      <DependentUpon>employee_information_form_report.vb</DependentUpon>
+    </Compile>
+    <Compile Include="employee_information_form_report.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="display-one-employee.Designer.vb">
+      <DependentUpon>display-one-employee.vb</DependentUpon>
+    </Compile>
+    <Compile Include="display-one-employee.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="display_page.Designer.vb">
+      <DependentUpon>display_page.vb</DependentUpon>
+    </Compile>
+    <Compile Include="display_page.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="employee_information.Designer.vb">
+      <DependentUpon>employee_information.vb</DependentUpon>
+    </Compile>
+    <Compile Include="employee_information.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="evaluation.Designer.vb">
+      <DependentUpon>evaluation.vb</DependentUpon>
+    </Compile>
+    <Compile Include="evaluation.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="holidays.Designer.vb">
+      <DependentUpon>holidays.vb</DependentUpon>
+    </Compile>
+    <Compile Include="holidays.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Home-page.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Home-page.Designer.vb">
+      <DependentUpon>Home-page.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="letter-of-thanks.Designer.vb">
+      <DependentUpon>letter-of-thanks.vb</DependentUpon>
+    </Compile>
+    <Compile Include="letter-of-thanks.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="MyCustomPanel1.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="penalties.Designer.vb">
+      <DependentUpon>penalties.vb</DependentUpon>
+    </Compile>
+    <Compile Include="penalties.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CustomDateTimePicker.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="promotion-and-bonus.Designer.vb">
+      <DependentUpon>promotion-and-bonus.vb</DependentUpon>
+    </Compile>
+    <Compile Include="promotion-and-bonus.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="display_employees.Designer.vb">
+      <DependentUpon>display_employees.vb</DependentUpon>
+    </Compile>
+    <Compile Include="display_employees.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="years-of-service.Designer.vb">
+      <DependentUpon>years-of-service.vb</DependentUpon>
+    </Compile>
+    <Compile Include="years-of-service.vb">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="absence.resx">
+      <DependentUpon>absence.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="absence_form_report.resx">
+      <DependentUpon>absence_form_report.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="courses.resx">
+      <DependentUpon>courses.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="courses_form_report.resx">
+      <DependentUpon>courses_form_report.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="evaluation_form_report.resx">
+      <DependentUpon>evaluation_form_report.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="holidays_form_report.resx">
+      <DependentUpon>holidays_form_report.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="courses_report.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>courses_report.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="letter_of_thanks_form_report.resx">
+      <DependentUpon>letter_of_thanks_form_report.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="login.resx">
+      <DependentUpon>login.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="penalties_form_report.resx">
+      <DependentUpon>penalties_form_report.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="penalties_report.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>penalties_report.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="absence_report.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>absence_report.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="promotion_and_bonus_form_report.resx">
+      <DependentUpon>promotion_and_bonus_form_report.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="years_of_service_form_report.resx">
+      <DependentUpon>years_of_service_form_report.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="years_of_service_report.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>years_of_service_report.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="evaluation_report.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>evaluation_report.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="promotion_and_bonus_report.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>promotion_and_bonus_report.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="letter_of_thanks_report.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>letter_of_thanks_report.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="holidays_report.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>holidays_report.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="employee_information_report.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>employee_information_report.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CustomTextBox.resx">
+      <DependentUpon>CustomTextBox.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="employee_information_form_report.resx">
+      <DependentUpon>employee_information_form_report.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="display-one-employee.resx">
+      <DependentUpon>display-one-employee.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="display_page.resx">
+      <DependentUpon>display_page.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="employee_information.resx">
+      <DependentUpon>employee_information.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="evaluation.resx">
+      <DependentUpon>evaluation.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="holidays.resx">
+      <DependentUpon>holidays.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Home-page.resx">
+      <DependentUpon>Home-page.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="letter-of-thanks.resx">
+      <DependentUpon>letter-of-thanks.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="penalties.resx">
+      <DependentUpon>penalties.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="promotion-and-bonus.resx">
+      <DependentUpon>promotion-and-bonus.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="display_employees.resx">
+      <DependentUpon>display_employees.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="years-of-service.resx">
+      <DependentUpon>years-of-service.vb</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="App.config">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="packages.config" />
+    <None Include="test2DataSet.xsc">
+      <DependentUpon>test2DataSet.xsd</DependentUpon>
+    </None>
+    <None Include="test2DataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>test2DataSet.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="test2DataSet.xss">
+      <DependentUpon>test2DataSet.xsd</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="bin\Debug\requirements.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="bin\Debug\information.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="bin\Debug\image.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="bin\Debug\information %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="bin\Debug\resume.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="bin\Debug\recruitment %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="bin\Debug\recruitment %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="bin\Debug\resources-management.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="bin\Debug\menu-bar2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="bin\Debug\add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="bin\Debug\left-arrow.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="bin\Debug\right-arrow.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="bin\Debug\home-button.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="bin\Debug\order.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="bin\Debug\group.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="bin\Debug\profile-user.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\MyIcon.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\MyIcon.png.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="bin\Debug\MyIcon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\actionIcon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="bin\Debug\actionIcon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="bin\Debug\deleteIcon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="bin\Debug\editIcon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="bin\Debug\bell.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+</Project>

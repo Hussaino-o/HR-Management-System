@@ -1,0 +1,3 @@
+﻿Public Class letter_of_thanks_form_report
+
+End Class
